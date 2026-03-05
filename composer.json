@@ -1,0 +1,24 @@
+{
+    "name": "wevitos/wevitos",
+    "description": "Lightweight error tracking client for Wevitos",
+    "type": "library",
+    "license": "MIT",
+    "minimum-stability": "stable",
+    "require": {
+        "php": ">=7.4",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Wevitos\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Wevitos\\Laravel\\ServiceProvider"
+            ]
+        }
+    }
+}
